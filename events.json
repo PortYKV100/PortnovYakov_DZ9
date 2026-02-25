@@ -1,0 +1,42 @@
+[
+  {
+    "signature": "Brute Force Attack",
+    "timestamp": "2023-10-01T10:00:00"
+  },
+  {
+    "signature": "SQL Injection",
+    "timestamp": "2023-10-01T10:15:00"
+  },
+  {
+    "signature": "Brute Force Attack",
+    "timestamp": "2023-10-01T11:00:00"
+  },
+  {
+    "signature": "XSS Attack",
+    "timestamp": "2023-10-01T12:00:00"
+  },
+  {
+    "signature": "Port Scanning",
+    "timestamp": "2023-10-01T13:00:00"
+  },
+  {
+    "signature": "SQL Injection",
+    "timestamp": "2023-10-01T14:00:00"
+  },
+  {
+    "signature": "Brute Force Attack",
+    "timestamp": "2023-10-01T15:00:00"
+  },
+  {
+    "signature": "DDoS Attack",
+    "timestamp": "2023-10-01T16:00:00"
+  },
+  {
+    "signature": "XSS Attack",
+    "timestamp": "2023-10-01T17:00:00"
+  },
+  {
+    "signature": "Brute Force Attack",
+    "timestamp": "2023-10-01T18:00:00"
+  }
+]
